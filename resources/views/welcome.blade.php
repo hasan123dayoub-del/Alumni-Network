@@ -5,6 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Alumni Network API</title>
     <meta name="description" content="Alumni Network: a team-built Laravel API for alumni, students and universities. Try it live with demo accounts.">
+    <!-- Link previews (LinkedIn, Slack, X): the image is public/og-image.jpg -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Alumni Network API">
+    <meta property="og:description" content="Alumni Network: a team-built Laravel API for alumni, students and universities. Try it live with demo accounts.">
+    <meta property="og:url" content="https://alumni-network-hasan.vercel.app/">
+    <meta property="og:image" content="https://alumni-network-hasan.vercel.app/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <style>
         :root { --bg: #fafafa; --surface: #fff; --border: #e4e4e7; --text: #52525b; --text-h: #09090b; --accent: #4f46e5; --accent-bg: rgba(79, 70, 229, .08); }
         @media (prefers-color-scheme: dark) {
